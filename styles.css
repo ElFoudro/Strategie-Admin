@@ -50,12 +50,12 @@ header {
     top: 0;
     left: 0;
     width: 100%;
-    padding: 15px 50px;
+    padding: 2px 50px;
     display: flex;
     justify-content: space-between;
     align-items: center;
     z-index: 1000;
-	background-color: rgba(25,45,70,0.98);
+	background-color: rgba(20,30,50,0.98);
 }
 
 .logo-container {
