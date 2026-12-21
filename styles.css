@@ -946,6 +946,21 @@ footer {
 
 	/* ------- 7. AJOUTS (v0.7) : bandeaux, repères, parcours, méthode ------- */
 
+/* Accueil : l'image et les 3 repères occupent exactement l'écran,
+   "L'accompagnement" commence juste après */
+.home-top {
+    min-height: 100vh;
+    min-height: 100svh;
+    display: flex;
+    flex-direction: column;
+}
+
+.home-top .hero-home {
+    flex: 1;
+    height: auto;
+    min-height: 460px;
+}
+
 /* Bandeaux des pages Prestations / À propos / Contact */
 .hero-banner {
     height: 45vh;
