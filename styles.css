@@ -55,7 +55,8 @@ header {
     justify-content: space-between;
     align-items: center;
     z-index: 1000;
-	background-color: rgba(20,30,50,0.98);
+	background-color: #ffffff;
+	border-bottom: 1px solid #e5e7eb;
 }
 
 .logo-container {
@@ -80,7 +81,7 @@ nav ul {
 }
 
 nav a {
-    color: white;
+    color: var(--bleu-fonce);
     text-decoration: none;
     font-size: 0.9rem;
     font-weight: 700;
@@ -92,13 +93,14 @@ nav a {
 }
 
 nav a:hover { 
-    color: var(--or-leger);
+    color: #8a7433;
     background-color: transparent !important;
 }
 
 nav a.active {
     background-color: transparent !important;
-    color: var(--or) !important;
+    color: #8a7433 !important;
+    border-bottom: 2px solid var(--or);
     cursor: default;
     pointer-events: none;
 }
@@ -939,4 +941,135 @@ footer {
 .legal-container li {
     margin-bottom: 8px;
     line-height: 1.5;
+}
+
+
+	/* ------- 7. AJOUTS (v0.7) : bandeaux, repères, parcours, méthode ------- */
+
+/* Bandeaux des pages Prestations / À propos / Contact */
+.hero-banner {
+    height: 45vh;
+    min-height: 380px;
+}
+
+.hero-banner .hero-title {
+    margin-bottom: 20px;
+}
+
+.hero-banner .hero-description {
+    margin-bottom: 0;
+}
+
+.banner-prestations { background-image: url(Images/bandeau-prestations.jpg); }
+.banner-a-propos   { background-image: url(Images/bandeau-a-propos.jpg); }
+.banner-contact    { background-image: url(Images/bandeau-contact.jpg); }
+
+/* Accueil : 3 repères sous l'en-tête */
+.reperes-section {
+    background-color: var(--bleu-fonce);
+    padding: 30px 20px;
+}
+
+.reperes-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-around;
+    gap: 30px;
+    flex-wrap: wrap;
+    text-align: center;
+}
+
+.repere {
+    flex: 1;
+    min-width: 220px;
+}
+
+.repere strong {
+    display: block;
+    color: var(--or);
+    font-size: 1.15rem;
+    margin-bottom: 4px;
+}
+
+.repere span {
+    color: #dce6f1;
+    font-size: 0.95rem;
+}
+
+/* Accueil : parcours dans le bloc "25 ans" */
+.parcours-list {
+    list-style: none;
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    padding: 0 30px;
+    color: white;
+    font-size: 1.05rem;
+    font-weight: 600;
+}
+
+.parcours-list li {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.parcours-list li span {
+    flex: 0 0 34px;
+    height: 34px;
+    border: 2px solid var(--or);
+    border-radius: 50%;
+    color: var(--or);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.95rem;
+}
+
+/* Prestations : méthode détaillée */
+.step {
+    min-width: 220px;
+}
+
+.step p {
+    color: #555;
+    font-size: 0.95rem;
+    line-height: 1.55;
+    max-width: 290px;
+    margin: 0 auto;
+}
+
+.methodology-notes {
+    margin-top: 40px;
+    padding-top: 25px;
+    border-top: 1px solid #e5e5e5;
+}
+
+.methodology-notes p {
+    color: #444;
+    font-size: 1rem;
+    line-height: 1.6;
+    margin-bottom: 6px;
+}
+
+/* À propos : lien LinkedIn sous la signature */
+.signature-linkedin a {
+    color: #8a7433;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.signature-linkedin a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 900px) {
+    header { padding: 6px 20px; flex-wrap: wrap; justify-content: center; gap: 4px; }
+    nav ul { gap: 8px; flex-wrap: wrap; justify-content: center; }
+    .hero-banner { height: auto; min-height: 420px; padding-top: 80px; }
+    .home-about-container { flex-direction: column; gap: 40px; }
+    .ha-visual { width: 100%; }
 }
